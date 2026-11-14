@@ -1,0 +1,1 @@
+{"root": "web", "framework": "static", "output": "dist", "spa": true, "smoke": "Dawnline", "domains": ["dawnline.mmix.biz"]}
