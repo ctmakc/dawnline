@@ -57,6 +57,13 @@ export default function App() {
   const cache = useRef(new Map<string, Series>());
   const hzWorker = useRef<Worker | null>(null);
   const bugRef = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    const d = bugRef.current;
+    if (!d) return;
+    const h = () => d.close();
+    d.addEventListener('mmixreview:entry', h);
+    return () => d.removeEventListener('mmixreview:entry', h);
+  }, []);
 
   useReveal();
 
