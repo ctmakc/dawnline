@@ -1,0 +1,467 @@
+[
+  {
+    "id": "apollo-11",
+    "name": "Apollo 11 (Eagle)",
+    "group": "historic",
+    "lat": 0.67416,
+    "lon": 23.47314,
+    "elevation_note": "-1926 m vs 1737.4 km sphere",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), LM position, +/-0.3 m"
+  },
+  {
+    "id": "apollo-12",
+    "name": "Apollo 12 (Intrepid)",
+    "group": "historic",
+    "lat": -3.0128,
+    "lon": -23.4219,
+    "elevation_note": "-1422 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), LM position, +/-2.2 m"
+  },
+  {
+    "id": "apollo-14",
+    "name": "Apollo 14 (Antares)",
+    "group": "historic",
+    "lat": -3.64589,
+    "lon": -17.47194,
+    "elevation_note": "-1062 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), LM position, +/-0.4 m"
+  },
+  {
+    "id": "apollo-15",
+    "name": "Apollo 15 (Falcon)",
+    "group": "historic",
+    "lat": 26.13239,
+    "lon": 3.6333,
+    "elevation_note": "-1931 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), LM position, +/-1.0 m"
+  },
+  {
+    "id": "apollo-16",
+    "name": "Apollo 16 (Orion)",
+    "group": "historic",
+    "lat": -8.9734,
+    "lon": 15.5011,
+    "elevation_note": "+8 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), LM position, +/-3.0 m"
+  },
+  {
+    "id": "apollo-17",
+    "name": "Apollo 17 (Challenger)",
+    "group": "historic",
+    "lat": 20.1911,
+    "lon": 30.7723,
+    "elevation_note": "-2626 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), LM position, +/-3.5 m"
+  },
+  {
+    "id": "change-3",
+    "name": "Chang'e 3 / Yutu",
+    "group": "historic",
+    "lat": 44.1214,
+    "lon": -19.5117,
+    "elevation_note": "-2630 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), +/-9.1 m; IAU site name Guang Han Gong"
+  },
+  {
+    "id": "change-4",
+    "name": "Chang'e 4 / Yutu-2",
+    "group": "historic",
+    "lat": -45.4562,
+    "lon": 177.5886,
+    "elevation_note": "-5928 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), +/-10 m; IAU Statio Tianhe, Von Karman crater"
+  },
+  {
+    "id": "change-5",
+    "name": "Chang'e 5",
+    "group": "historic",
+    "lat": 43.0576,
+    "lon": -51.9161,
+    "elevation_note": "-2539 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), +/-10 m; Mons Rumker region"
+  },
+  {
+    "id": "change-6",
+    "name": "Chang'e 6",
+    "group": "historic",
+    "lat": -41.6383,
+    "lon": -153.9857,
+    "elevation_note": "-5252 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), +/-10 m; Apollo basin, far side"
+  },
+  {
+    "id": "chandrayaan-3-vikram",
+    "name": "Chandrayaan-3 Vikram",
+    "group": "historic",
+    "lat": -69.374,
+    "lon": 32.3187,
+    "elevation_note": "+532 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), +/-10 m; IAU Statio Shiv Shakti (-69.37, 32.32)"
+  },
+  {
+    "id": "slim",
+    "name": "SLIM (JAXA)",
+    "group": "historic",
+    "lat": -13.316,
+    "lon": 25.251,
+    "elevation_note": "-913 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), +/-10 m; near Shioli crater"
+  },
+  {
+    "id": "im-1-odysseus",
+    "name": "IM-1 Odysseus",
+    "group": "historic",
+    "lat": -80.1276,
+    "lon": 1.4367,
+    "elevation_note": "+2580 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), +/-10 m; near Malapert A, landed tipped over"
+  },
+  {
+    "id": "im-2-athena",
+    "name": "IM-2 Athena",
+    "group": "historic",
+    "lat": -84.7906,
+    "lon": 29.19567,
+    "elevation_note": "+5321 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), +/-5 m; on its side in a 20 m crater, ~250 m from target (Mons Mouton)"
+  },
+  {
+    "id": "blue-ghost-1",
+    "name": "Blue Ghost Mission 1",
+    "group": "historic",
+    "lat": 18.5622,
+    "lon": 61.8102,
+    "elevation_note": "-3650 m",
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), +/-10 m; near Mons Latreille, Mare Crisium"
+  },
+  {
+    "id": "ispace-m2-resilience",
+    "name": "ispace Mission 2 Resilience (crash site)",
+    "group": "historic",
+    "lat": 60.4445,
+    "lon": -4.588,
+    "precision": "exact landing",
+    "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS",
+    "source_note": "LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283:92-103, updated 2026), impact point 2025-06-05, +/-10 m; Mare Frigoris; crash, not a landing"
+  },
+  {
+    "id": "pcb-peak-near-cabeus-b",
+    "name": "Peak near Cabeus B",
+    "group": "artemis-candidate",
+    "lat": -83.369,
+    "lon": -67.665,
+    "precision": "representative site",
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JE009434",
+    "source_note": "Wueller et al. 2026 JGR Planets Table A1, site PCB04; NASA publishes region names only"
+  },
+  {
+    "id": "haworth",
+    "name": "Haworth",
+    "group": "artemis-candidate",
+    "lat": -86.99,
+    "lon": -24.254,
+    "precision": "representative site",
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JE009434",
+    "source_note": "Wueller et al. 2026 Table A1, site HW_K2023 (from Kring et al. 2023); NASA publishes names only"
+  },
+  {
+    "id": "malapert-massif",
+    "name": "Malapert Massif",
+    "group": "artemis-candidate",
+    "lat": -85.992,
+    "lon": 2.056,
+    "precision": "representative site",
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JE009434",
+    "source_note": "Wueller et al. 2026 Table A1, site MMA_K2023 (Kring et al. 2023)"
+  },
+  {
+    "id": "mons-mouton-plateau",
+    "name": "Mons Mouton Plateau",
+    "group": "artemis-candidate",
+    "lat": -84.805,
+    "lon": 24.887,
+    "precision": "representative site",
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JE009434",
+    "source_note": "Wueller et al. 2026 Table A1, site MMP02; region ~565 km2 suitable area"
+  },
+  {
+    "id": "mons-mouton",
+    "name": "Mons Mouton",
+    "group": "artemis-candidate",
+    "lat": -85.416,
+    "lon": 31.851,
+    "precision": "representative site",
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JE009434",
+    "source_note": "Wueller et al. 2026 Table A1, site MMO01"
+  },
+  {
+    "id": "nobile-rim-1",
+    "name": "Nobile Rim 1",
+    "group": "artemis-candidate",
+    "lat": -85.295,
+    "lon": 36.917,
+    "precision": "representative site",
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JE009434",
+    "source_note": "Wueller et al. 2026 Table A1, site NR101"
+  },
+  {
+    "id": "nobile-rim-2",
+    "name": "Nobile Rim 2",
+    "group": "artemis-candidate",
+    "lat": -84.074,
+    "lon": 59.197,
+    "precision": "representative site",
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JE009434",
+    "source_note": "Wueller et al. 2026 Table A1, site NR2_K2023 (Kring et al. 2023)"
+  },
+  {
+    "id": "de-gerlache-rim-2",
+    "name": "de Gerlache Rim 2",
+    "group": "artemis-candidate",
+    "lat": -88.45,
+    "lon": -67.859,
+    "precision": "representative site",
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JE009434",
+    "source_note": "Wueller et al. 2026 Table A1, site dGR2_K2023 (Kring et al. 2023)"
+  },
+  {
+    "id": "slater-plain",
+    "name": "Slater Plain",
+    "group": "artemis-candidate",
+    "lat": -87.073,
+    "lon": 126.131,
+    "precision": "representative site",
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JE009434",
+    "source_note": "Wueller et al. 2026 Table A1, site SP06"
+  },
+  {
+    "id": "shackleton-crater",
+    "name": "Shackleton crater",
+    "group": "polar-feature",
+    "lat": -89.67,
+    "lon": 129.78,
+    "precision": "feature center",
+    "source_url": "https://planetarynames.wr.usgs.gov/Feature/5450",
+    "source_note": "IAU Gazetteer center, D 20.9 km"
+  },
+  {
+    "id": "de-gerlache-crater",
+    "name": "de Gerlache crater",
+    "group": "polar-feature",
+    "lat": -88.48,
+    "lon": -88.34,
+    "precision": "feature center",
+    "source_url": "https://planetarynames.wr.usgs.gov/Feature/1439",
+    "source_note": "IAU Gazetteer center, D 32.7 km"
+  },
+  {
+    "id": "haworth-crater",
+    "name": "Haworth crater",
+    "group": "polar-feature",
+    "lat": -87.45,
+    "lon": -5.17,
+    "precision": "feature center",
+    "source_url": "https://planetarynames.wr.usgs.gov/Feature/14502",
+    "source_note": "IAU Gazetteer center, D 51.4 km"
+  },
+  {
+    "id": "nobile-crater",
+    "name": "Nobile crater",
+    "group": "polar-feature",
+    "lat": -85.28,
+    "lon": 53.27,
+    "precision": "feature center",
+    "source_url": "https://planetarynames.wr.usgs.gov/Feature/4321",
+    "source_note": "IAU Gazetteer center, D 79.3 km"
+  },
+  {
+    "id": "malapert-crater",
+    "name": "Malapert crater",
+    "group": "polar-feature",
+    "lat": -85.0,
+    "lon": 11.4,
+    "precision": "feature center",
+    "source_url": "https://planetarynames.wr.usgs.gov/Feature/3603",
+    "source_note": "IAU Gazetteer center, D 72.4 km"
+  },
+  {
+    "id": "cabeus-crater",
+    "name": "Cabeus crater",
+    "group": "polar-feature",
+    "lat": -85.33,
+    "lon": -42.13,
+    "precision": "feature center",
+    "source_url": "https://planetarynames.wr.usgs.gov/Feature/953",
+    "source_note": "IAU Gazetteer center, D 100.6 km; LCROSS impact area"
+  },
+  {
+    "id": "faustini-crater",
+    "name": "Faustini crater",
+    "group": "polar-feature",
+    "lat": -87.18,
+    "lon": 84.31,
+    "precision": "feature center",
+    "source_url": "https://planetarynames.wr.usgs.gov/Feature/1919",
+    "source_note": "IAU Gazetteer center, D 42.5 km"
+  },
+  {
+    "id": "shoemaker-crater",
+    "name": "Shoemaker crater",
+    "group": "polar-feature",
+    "lat": -88.14,
+    "lon": 45.91,
+    "precision": "feature center",
+    "source_url": "https://planetarynames.wr.usgs.gov/Feature/5494",
+    "source_note": "IAU Gazetteer center, D 51.8 km"
+  },
+  {
+    "id": "mons-mouton-feature",
+    "name": "Mons Mouton (mountain)",
+    "group": "polar-feature",
+    "lat": -84.6,
+    "lon": 31.0,
+    "precision": "feature center",
+    "source_url": "https://planetarynames.wr.usgs.gov/Feature/16070",
+    "source_note": "IAU Gazetteer center, D ~130 km; summit point not published"
+  },
+  {
+    "id": "mons-malapert-feature",
+    "name": "Mons Malapert (mountain)",
+    "group": "polar-feature",
+    "lat": -85.98,
+    "lon": -1.67,
+    "precision": "feature center",
+    "source_url": "https://planetarynames.wr.usgs.gov/Feature/16338",
+    "source_note": "IAU Gazetteer center (name approved 2024), D ~67 km"
+  },
+  {
+    "id": "shackleton-rim-illum",
+    "name": "Shackleton rim, high-illumination point",
+    "group": "polar-feature",
+    "lat": -89.7849,
+    "lon": -156.03,
+    "precision": "published point",
+    "source_url": "https://ntrs.nasa.gov/api/citations/20170007365/downloads/20170007365.pdf",
+    "source_note": "Glaser et al. 2018 PSS Table 1, point S: 81% sunlit (surface, 20-yr mean)"
+  },
+  {
+    "id": "connecting-ridge-c1",
+    "name": "Shackleton connecting ridge, point C1",
+    "group": "polar-feature",
+    "lat": -89.4505,
+    "lon": -137.16,
+    "precision": "published point",
+    "source_url": "https://ntrs.nasa.gov/api/citations/20170007365/downloads/20170007365.pdf",
+    "source_note": "Glaser et al. 2018 PSS Table 1: 76% at surface, 88% at 2 m; best-lit point found"
+  },
+  {
+    "id": "connecting-ridge-c2",
+    "name": "Shackleton connecting ridge, point C2",
+    "group": "polar-feature",
+    "lat": -89.3157,
+    "lon": -114.06,
+    "precision": "published point",
+    "source_url": "https://ntrs.nasa.gov/api/citations/20170007365/downloads/20170007365.pdf",
+    "source_note": "Glaser et al. 2018 PSS Table 1: 75.6% sunlit at surface"
+  },
+  {
+    "id": "de-gerlache-rim-illum",
+    "name": "de Gerlache rim, high-illumination point",
+    "group": "polar-feature",
+    "lat": -88.71,
+    "lon": -68.7,
+    "precision": "published point",
+    "source_url": "https://doi.org/10.1016/j.icarus.2010.03.028",
+    "source_note": "Bussey et al. 2010 Icarus 208:558, Table 2 point C; shortest maximum eclipse"
+  },
+  {
+    "id": "shackleton-ridge-120e",
+    "name": "Ridge off Shackleton rim along 120E",
+    "group": "polar-feature",
+    "lat": -88.79,
+    "lon": 124.5,
+    "precision": "published point",
+    "source_url": "https://doi.org/10.1016/j.icarus.2010.03.028",
+    "source_note": "Bussey et al. 2010 Table 2 point D (abstract: 88.74S, 86% lit)"
+  },
+  {
+    "id": "malapert-summit-m1",
+    "name": "Malapert Mountain, high point M1",
+    "group": "polar-feature",
+    "lat": -86.04,
+    "lon": 2.7,
+    "precision": "published point",
+    "source_url": "https://doi.org/10.1016/j.icarus.2010.03.028",
+    "source_note": "Bussey et al. 2010 Table 2, Malapert point M1 (M2 at -86.00, -2.9)"
+  },
+  {
+    "id": "viper",
+    "name": "VIPER planned landing site",
+    "group": "upcoming",
+    "lat": -85.449452,
+    "lon": 31.064135,
+    "precision": "published point",
+    "source_url": "https://www.nationalacademies.org/cdn/materials/9fba0b0c-198c-4772-a367-136febe32e2a",
+    "source_note": "Colaprete, NASA, Natl Academies talk 2021-08-19; W edge of Nobile; plan for 2023 landing, may change for Blue Moon MK1 2027 delivery"
+  },
+  {
+    "id": "change-7",
+    "name": "Chang'e 7 preferred site (unofficial)",
+    "group": "upcoming",
+    "lat": -88.8,
+    "lon": 123.4,
+    "precision": "published point",
+    "source_url": "https://www.planetary.org/space-missions/change-7",
+    "source_note": "UNOFFICIAL rounded value (Weibo via Wikipedia); Planetary Society: Shackleton rim preferred; within ~1 km of Bussey point D; launch 2027"
+  },
+  {
+    "id": "im-3-reiner-gamma",
+    "name": "IM-3 target: Reiner Gamma",
+    "group": "upcoming",
+    "lat": 7.39,
+    "lon": -58.96,
+    "precision": "feature center",
+    "source_url": "https://planetarynames.wr.usgs.gov/Feature/4987",
+    "source_note": "IAU center of Reiner Gamma swirl (D 73 km); exact IM-3 point not published (press: ~7.5N, 59W); NET 2027"
+  },
+  {
+    "id": "blue-moon-mk1-endurance",
+    "name": "Blue Moon MK1 Endurance (proxy point)",
+    "group": "upcoming",
+    "lat": -89.4505,
+    "lon": -137.16,
+    "precision": "published point",
+    "source_url": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/",
+    "source_note": "PROXY: NASA says 'Shackleton Connecting Ridge', no coordinates; point = Glaser 2018 ridge C1"
+  }
+]

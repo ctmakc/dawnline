@@ -1,0 +1,27 @@
+{
+  "name": "dawnline",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "license": "Apache-2.0",
+  "description": "Dawnline: compare lunar landing sites and dates by real sunlight and Earth visibility over the LOLA horizon",
+  "dependencies": {
+    "@fontsource/jost": "^5.3.0",
+    "@fontsource/space-mono": "^5.3.0",
+    "astronomy-engine": "^2.1.19",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21"
+  },
+  "private": true,
+  "type": "module"
+}

@@ -1,0 +1,20 @@
+{
+ "utc": "2026-11-15T00:00Z",
+ "radius_km": 200.0,
+ "px_m": 240.0,
+ "n": 1666,
+ "sun_bf": [
+  -0.41342809423941584,
+  0.9101318344912048,
+  -0.027152435235881737
+ ],
+ "lit_fraction": 0.3312,
+ "projection": "south polar stereographic, image centre = pole, up = 0 deg E, right = 90 deg E",
+ "tile": {
+  "n": 1250,
+  "px_m": 400.0,
+  "radius_km": 250.0,
+  "dtype": "int16le metres vs 1737.4 km",
+  "projection": "south polar stereographic, row 0 = +y (0 deg E side), col 0 = -x"
+ }
+}
