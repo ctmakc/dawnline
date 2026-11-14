@@ -3,6 +3,7 @@
 **Land where the light stays.** Dawnline is a browser tool for comparing lunar landing sites and landing dates. It traces the real Sun and Earth over each site's measured horizon, hour by hour, using NASA LRO LOLA terrain.
 
 Live app: https://dawnline.mmix.biz
+Demo video (28 s screen recording of the live app): https://dawnline.mmix.biz/demo.mp4, also in this repo at `web/public/demo.mp4`
 Built for the NASA Space Apps Challenge 2026, challenge "Lunar Landing Site Navigator". Team page: https://www.spaceappschallenge.org/2026/find-a-team/farmpulse-field-shift/
 
 ## What it answers
