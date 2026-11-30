@@ -56,14 +56,6 @@ export default function App() {
   const [dock, setDock] = useState(false);
   const cache = useRef(new Map<string, Series>());
   const hzWorker = useRef<Worker | null>(null);
-  const bugRef = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
-    const d = bugRef.current;
-    if (!d) return;
-    const h = () => d.close();
-    d.addEventListener('mmixreview:entry', h);
-    return () => d.removeEventListener('mmixreview:entry', h);
-  }, []);
 
   useReveal();
 
@@ -169,7 +161,6 @@ export default function App() {
           <a href="#elsewhere">Elsewhere</a>
           <a href="#method">Method &amp; data</a>
         </nav>
-        <button className="bugbtn" onClick={() => bugRef.current?.showModal()}>Report a bug</button>
       </header>
 
       <main id="top">
@@ -387,12 +378,6 @@ export default function App() {
         </button>
         <a className="ct" href={TEAM_URL} tabIndex={dock ? 0 : -1}>Contact team</a>
       </div>
-
-      <dialog ref={bugRef} data-mmix-bug className="bugdlg" aria-label="Report a bug">
-        <p style={{ marginTop: 0 }}>Found something wrong? Point at it on the page and leave a note.</p>
-        <mmix-review-entry />
-        <button className="bugbtn" style={{ marginTop: '1rem' }} onClick={() => bugRef.current?.close()}>Close</button>
-      </dialog>
     </>
   );
 }

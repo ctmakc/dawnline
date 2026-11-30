@@ -50,8 +50,6 @@ button, input, select { font: inherit; color: inherit; }
 .top nav { display: flex; gap: 1.25rem; margin-left: auto; font-size: 0.86rem; }
 .top nav a { text-decoration: none; color: var(--regolith-400); transition: color var(--t-micro) var(--ease-out); }
 .top nav a:hover { color: var(--dust); }
-.bugbtn { background: none; border: 1px solid var(--regolith-700); border-radius: 2px; padding: 0.3rem 0.6rem; font-size: 0.78rem; color: var(--regolith-400); cursor: pointer; }
-.bugbtn:hover { color: var(--dust); border-color: var(--regolith-400); }
 
 /* ---------- hero ---------- */
 .hero {
@@ -254,7 +252,6 @@ footer { padding: 4rem var(--gutter) 6rem; margin-top: 4rem; border-top: 1px sol
   .hero .intro { order: 1; }
   .hero .side { order: 3; }
   .top nav { display: none; }
-  .bugbtn { margin-left: auto; }
   h1 { margin-bottom: 0.8rem; }
   .lede { margin-bottom: 0; font-size: 1rem; }
   .eyebrow { margin-bottom: 0.8rem; }
