@@ -9,5 +9,11 @@ const html = render();
 const file = resolve(dist, 'index.html');
 const page = readFileSync(file, 'utf8');
 if (!page.includes('<div id="root"></div>')) throw new Error('prerender: empty #root not found');
-writeFileSync(file, page.replace('<div id="root"></div>', `<div id="root">${html}</div>`));
+let out = page.replace('<div id="root"></div>', `<div id="root">${html}</div>`);
+// the 20 KB stylesheet goes inline: one request less before the first paint
+out = out.replace(/<link rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)"[^>]*>/, (m, href) => {
+  const css = readFileSync(resolve(dist, '.' + href), 'utf8');
+  return `<style>${css}</style>`;
+});
+writeFileSync(file, out);
 console.log(`prerender: ${html.length} chars into dist/index.html`);

@@ -27,7 +27,7 @@ export function PoleMap({ sites, selectedId, compareIds, pin, sunBf, onSelect, o
   }, [sunBf]);
 
   const click = (e: React.MouseEvent<HTMLDivElement>) => {
-    if ((e.target as HTMLElement).closest('button')) return;
+    if ((e.target as HTMLElement).closest('.mk')) return;
     const r = e.currentTarget.getBoundingClientRect();
     const [lat, lon] = fracToLatLon((e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height);
     onPin(lat, lon);
@@ -42,11 +42,11 @@ export function PoleMap({ sites, selectedId, compareIds, pin, sunBf, onSelect, o
       style={{ ['--sweep-angle' as string]: `${sweepAngle.toFixed(1)}deg` }}
       onClick={click}
       role="group"
-      aria-label="South polar map, 400 by 400 km. Select a site marker or tap the terrain to drop your own pin."
+      aria-label="South polar map, 400 by 400 km. Tap a site marker or the terrain to drop your own pin; the Site list chooses any site."
     >
       <img
         src="/img/pole-900.webp"
-        srcSet="/img/pole-900.webp 900w, /img/pole-1600.webp 1600w"
+        srcSet="/img/pole-720.webp 720w, /img/pole-900.webp 900w, /img/pole-1600.webp 1600w"
         sizes="(max-width: 900px) 100vw, 58vw"
         width={1600}
         height={1600}
@@ -71,27 +71,27 @@ export function PoleMap({ sites, selectedId, compareIds, pin, sunBf, onSelect, o
           .filter(Boolean)
           .join(' ');
         return (
-          <button
+          // pointer marker; keyboard and screen readers choose sites from the «Site» list next to the map
+          <span
             key={s.id}
             className={cls}
             style={{ left: `${f[0] * 100}%`, top: `${f[1] * 100}%` }}
             onClick={() => onSelect(s.id)}
-            aria-label={s.name}
-            aria-pressed={s.id === selectedId}
+            title={s.name}
           >
-            <span className="tag">{s.name.replace(/, (point|high-illumination point)/, ' ·')}</span>
-          </button>
+            <span className="tag" aria-hidden="true">{s.name.replace(/, (point|high-illumination point)/, ' ·')}</span>
+          </span>
         );
       })}
       {pin && pinF && (
-        <button
+        <span
           className={`mk pin ${pin.id === selectedId ? 'sel' : ''} ${pinF[0] > 0.5 ? 'left' : ''}`}
           style={{ left: `${pinF[0] * 100}%`, top: `${pinF[1] * 100}%` }}
           onClick={() => onSelect(pin.id)}
-          aria-label="Your pin"
+          title="Your pin"
         >
-          <span className="tag">Your pin</span>
-        </button>
+          <span className="tag" aria-hidden="true">Your pin</span>
+        </span>
       )}
     </div>
   );

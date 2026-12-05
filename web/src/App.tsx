@@ -189,6 +189,24 @@ export default function App() {
           <div className="side">
             <div className="controls">
               <div className="ctl">
+                <label htmlFor="sitepick">Site</label>
+                <select
+                  id="sitepick" value={site ? selectedId : ''}
+                  style={{ background: 'var(--regolith-900)', border: '1px solid var(--regolith-700)', borderRadius: 2, padding: '0.5rem', minHeight: 44, maxWidth: '100%' }}
+                  onChange={(e) => e.target.value && select(e.target.value)}
+                >
+                  {!site && <option value="">Loading sites…</option>}
+                  {(['artemis-candidate', 'polar-feature', 'upcoming', 'historic', 'custom'] as const).map((g) => {
+                    const list = all.filter((s) => s.group === g);
+                    return list.length ? (
+                      <optgroup key={g} label={GROUP_LABEL[g]}>
+                        {list.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
+                      </optgroup>
+                    ) : null;
+                  })}
+                </select>
+              </div>
+              <div className="ctl">
                 <label htmlFor="landing">Landing day (UTC)</label>
                 <div className="daterow">
                   <input

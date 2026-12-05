@@ -155,7 +155,7 @@ h1 em { font-style: normal; color: var(--sun); }
 }
 .js .mk .tag { opacity: 0; }
 .mk.left .tag { left: auto; right: 18px; }
-.js .mk:hover .tag, .js .mk:focus-visible .tag, .js .mk.sel .tag { opacity: 1; }
+.js .mk:hover .tag, .js .mk.sel .tag { opacity: 1; }
 .mk.sel { z-index: 2; }
 .mk.pin::before { border-radius: 0; transform: rotate(45deg); border-color: var(--sun); }
 .compass { position: absolute; font-family: var(--mono); font-size: 0.66rem; color: var(--dust); background: color-mix(in srgb, var(--void) 78%, transparent); padding: 0.05rem 0.3rem; pointer-events: none; }

@@ -20,7 +20,7 @@
     <link rel="canonical" href="https://dawnline.mmix.biz/" />
     <link rel="apple-touch-icon" href="/img/logo-512.png" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0B0A'/%3E%3Cpath d='M4 22a12 12 0 0 1 12-12v12z' fill='%232A2926'/%3E%3Cpath d='M16 10a12 12 0 0 1 12 12H16z' fill='%23FFD27A'/%3E%3C/svg%3E" />
-    <link rel="preload" as="image" href="/img/pole-900.webp" imagesrcset="/img/pole-900.webp 900w, /img/pole-1600.webp 1600w" imagesizes="(max-width: 900px) 100vw, 58vw" />
+    <link rel="preload" as="image" fetchpriority="high" href="/img/pole-720.webp" imagesrcset="/img/pole-720.webp 720w, /img/pole-900.webp 900w, /img/pole-1600.webp 1600w" imagesizes="(max-width: 900px) 100vw, 58vw" />
     <script type="application/ld+json">
       {"@context":"https://schema.org","@graph":[
         {"@type":"WebSite","@id":"https://dawnline.mmix.biz/#website","name":"Dawnline","url":"https://dawnline.mmix.biz/","inLanguage":"en","publisher":{"@id":"https://dawnline.mmix.biz/#org"}},
@@ -30,7 +30,7 @@
     </script>
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-D6D3B1DBQ4');
       /* Google Analytics loads after the page, so the app's own code comes first */
-      addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-D6D3B1DBQ4';document.head.appendChild(s)},1500)});</script>
+      (function(){var done=0;function go(){if(done)return;done=1;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-D6D3B1DBQ4';document.head.appendChild(s)}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){addEventListener(e,go,{once:true,passive:true})});addEventListener('load',function(){setTimeout(go,20000)})})();</script>
   </head>
   <body>
     <div id="root"></div>
