@@ -11,7 +11,7 @@ const REFS: [string, string][] = [
   ['LROC anthropogenic objects table (Wagner et al. 2017, Icarus 283), landed hardware positions', 'https://data.lroc.im-ldi.com/lroc/view_rdr/SHAPEFILE_ANTHROPOGENIC_OBJECTS'],
   ['Wueller et al. 2026, JGR Planets, Artemis III candidate site points (Table A1)', 'https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JE009434'],
   ['Glaser et al. 2018, Planetary and Space Science, illumination of the south pole (NTRS 20170007365)', 'https://ntrs.nasa.gov/citations/20170007365'],
-  ['Bussey et al. 2010, Icarus 208, illumination near the lunar south pole', 'https://doi.org/10.1016/j.icarus.2010.03.028'],
+  ['Bussey et al. 2010, Icarus 208, illumination near the lunar south pole', 'https://ui.adsabs.harvard.edu/abs/2010Icar..208..558B/abstract'],
   ['IAU / USGS Gazetteer of Planetary Nomenclature, crater and massif centres', 'https://planetarynames.wr.usgs.gov/'],
   ['NASA, update on Moon base rovers, landers and missions (Shackleton connecting ridge)', 'https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/'],
 ];
