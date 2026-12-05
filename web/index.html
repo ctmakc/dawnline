@@ -28,8 +28,9 @@
         {"@type":"WebApplication","@id":"https://dawnline.mmix.biz/#app","name":"Dawnline","url":"https://dawnline.mmix.biz/","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","description":"Lunar landing site navigator: sunlight and Earth visibility over NASA LOLA terrain horizons for any landing date.","image":"https://dawnline.mmix.biz/img/og-1200x630.jpg","license":"https://www.apache.org/licenses/LICENSE-2.0","publisher":{"@id":"https://dawnline.mmix.biz/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
       ]}
     </script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-D6D3B1DBQ4"></script>
-    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-D6D3B1DBQ4');</script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-D6D3B1DBQ4');
+      /* Google Analytics loads after the page, so the app's own code comes first */
+      addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-D6D3B1DBQ4';document.head.appendChild(s)},1500)});</script>
   </head>
   <body>
     <div id="root"></div>

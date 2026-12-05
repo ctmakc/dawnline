@@ -50,7 +50,7 @@ export function PoleMap({ sites, selectedId, compareIds, pin, sunBf, onSelect, o
         sizes="(max-width: 900px) 100vw, 58vw"
         width={1600}
         height={1600}
-        alt="Lunar south pole from LOLA laser altimetry, lit by the real Sun position on 15 November 2026 00:00 UTC: half the terrain in sunlight, crater floors in shadow."
+        alt="Lunar south pole terrain from LOLA, lit by the computed Sun on 15 November 2026"
         fetchPriority="high"
         decoding="async"
       />
