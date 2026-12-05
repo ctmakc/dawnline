@@ -1,0 +1,4 @@
+Contact: https://www.spaceappschallenge.org/2026/find-a-team/farmpulse-field-shift/
+Expires: 2027-12-05T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://dawnline.mmix.biz/.well-known/security.txt

@@ -1,0 +1,27 @@
+# Dawnline
+
+> Lunar landing site navigator built for NASA Space Apps Challenge 2026 (Lunar Landing Site Navigator challenge), Ottawa. It shows the real Sun and Earth over the measured NASA LOLA skyline of 45 lunar sites, hour by hour, for any landing day in the next year.
+
+## What it does
+- Pick a site and a landing day (UTC); mission length 7 days, 14 days, 1 lunar day, 90 days or 1 year.
+- For each site: sunlight (share of the solar disk above the skyline, mission average), solar energy for a sun-tracking panel at 2 m, longest night, Earth in view (direct-to-Earth radio possible) and longest blackout.
+- Full 360° LOLA horizon panorama with the Sun and Earth paths for every hour of the mission.
+- Compare up to four sites; each strip shows a year of landing days from 15 November 2026, with the best day marked.
+- Drop your own pin within 250 km of the pole; its horizon is traced in the browser from the 400 m terrain tile.
+
+## Site catalogue
+45 sites: 9 Artemis III candidate regions, 16 polar ridges and craters, 16 past landings, 4 planned landings.
+
+## Method and data
+- Terrain: NASA LRO Lunar Orbiter Laser Altimeter (LOLA) elevation models from the PDS: 20 m near the pole out to 87.5°S, then 40, 80 and 240 m grids, and the global 16 px/deg model for equatorial sites.
+- Ephemeris: the browser computes the Sun and Earth direction for every hour from 15 Nov 2026 to 14 Nov 2028 (17,544 steps) with astronomy-engine and the IAU Moon rotation model; positions are checked against JPL Horizons.
+- Sunlight is the fraction of the 0.27° solar disk above the skyline; energy is that fraction times 1.361 kW/m² before cell efficiency and dust. Earth counts as in view when its centre clears the skyline.
+- Limits: no local slope, boulders, lander shadow or panel dust; mast height fixed at 2 m. For comparison and teaching; mission operations need full-resolution terrain and a team check.
+- Built with an AI coding assistant (Claude Code by Anthropic) for code, data pipeline and copy; a human set the theme and checked the work. No image, video or data on the page is AI-generated.
+
+## Links
+- App: https://dawnline.mmix.biz/
+- Method and data: https://dawnline.mmix.biz/#method
+- Demo video (28 s): https://dawnline.mmix.biz/demo.mp4
+- Source code (Apache-2.0): https://github.com/ctmakc/dawnline
+- Team page: https://www.spaceappschallenge.org/2026/find-a-team/farmpulse-field-shift/
