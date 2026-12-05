@@ -192,7 +192,7 @@ export default function App() {
                 <label htmlFor="sitepick">Site</label>
                 <select
                   id="sitepick" value={site ? selectedId : ''}
-                  style={{ background: 'var(--regolith-900)', border: '1px solid var(--regolith-700)', borderRadius: 2, padding: '0.5rem', minHeight: 44, maxWidth: '100%' }}
+                  style={{ background: 'var(--regolith-900)', border: '1px solid var(--regolith-700)', borderRadius: 2, padding: '0.5rem', minHeight: 44, width: '100%', maxWidth: '100%', boxSizing: 'border-box', minWidth: 0 }}
                   onChange={(e) => e.target.value && select(e.target.value)}
                 >
                   {!site && <option value="">Loading sites…</option>}

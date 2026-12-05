@@ -83,6 +83,8 @@ h1 em { font-style: normal; color: var(--sun); }
 @keyframes rise { from { transform: translateY(105%); } to { transform: none; } }
 
 .controls { display: grid; gap: 1rem; margin-bottom: 1.6rem; }
+.controls > .ctl { min-width: 0; }
+#sitepick { text-overflow: ellipsis; }
 .ctl label, .ctl .lab { display: block; font-size: 0.82rem; color: var(--regolith-400); margin-bottom: 0.4rem; }
 .ctl input[type='date'], .ctl select {
   background: var(--regolith-900); border: 1px solid var(--regolith-700); border-radius: 2px;
