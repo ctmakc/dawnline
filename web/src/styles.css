@@ -280,6 +280,20 @@ footer { padding: 4rem var(--gutter) 6rem; margin-top: 4rem; border-top: 1px sol
   footer { padding-bottom: 8rem; }
 }
 
+/* phone polish 06.12: caps labels in normal case, compare row without the side gutter, tighter section and footer gaps */
+@media (max-width: 639px) {
+  #method h3.mono { text-transform: none !important; letter-spacing: 0 !important; font-size: 0.86rem !important; }
+  .hero { padding-bottom: 1rem; }
+  section.band { padding-top: 2.5rem; }
+  .cmp-row { grid-template-columns: 1fr 1fr 2.5rem; }
+  .cmp-row .nm { grid-column: 1 / 3; grid-row: 1; padding-right: 0; }
+  .cmp-row .rmc { position: static; grid-column: 3; grid-row: 1; justify-self: end; align-self: start; }
+  .cmp-row > :nth-child(2), .cmp-row > :nth-child(4) { grid-column: 1; }
+  .cmp-row > :nth-child(3), .cmp-row > :nth-child(5) { grid-column: 2; }
+  footer { margin-top: 2.5rem; padding-top: 2rem; padding-bottom: 2rem; }
+  #root { padding-bottom: 5rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .rv { opacity: 1; transform: none; }

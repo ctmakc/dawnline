@@ -13,7 +13,7 @@
 45 sites: 9 Artemis III candidate regions, 16 polar ridges and craters, 16 past landings, 4 planned landings.
 
 ## Method and data
-- Terrain: NASA LRO Lunar Orbiter Laser Altimeter (LOLA) elevation models from the PDS: 20 m near the pole out to 87.5°S, then 40, 80 and 240 m grids, and the global 16 px/deg model for equatorial sites.
+- Terrain: NASA LRO Lunar Orbiter Laser Altimeter (LOLA) elevation models from the PDS: 20 m near the pole out to 87.5°S, then coarser polar grids down to 240 m, and the global 16 px/deg model for equatorial sites.
 - Ephemeris: the browser computes the Sun and Earth direction for every hour from 15 Nov 2026 to 14 Nov 2028 (17,544 steps) with astronomy-engine and the IAU Moon rotation model; positions are checked against JPL Horizons.
 - Sunlight is the fraction of the 0.27° solar disk above the skyline; energy is that fraction times 1.361 kW/m² before cell efficiency and dust. Earth counts as in view when its centre clears the skyline.
 - Limits: no local slope, boulders, lander shadow or panel dust; mast height fixed at 2 m. For comparison and teaching; mission operations need full-resolution terrain and a team check.

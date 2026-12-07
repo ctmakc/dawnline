@@ -154,7 +154,7 @@ export default function App() {
   return (
     <>
       <header className="top">
-        <a className="wordmark" href="#top"><i aria-hidden="true" />Dawnline</a>
+        <a className="wordmark logo" href="#top"><i aria-hidden="true" />Dawnline</a>
         <nav aria-label="Sections">
           <a href="#horizon">Horizon</a>
           <a href="#compare">Compare</a>
@@ -168,8 +168,8 @@ export default function App() {
           <div className="intro">
             <p className="eyebrow">NASA Space Apps 2026, Lunar Landing Site Navigator</p>
             <h1>
-              <span className="line"><span>Land where</span></span>
-              <span className="line"><span>the <em>light</em> stays.</span></span>
+              <span className="line"><span>Land on the Moon</span></span>
+              <span className="line"><span>where the <em>light</em> stays.</span></span>
             </h1>
             <p className="lede">
               The real Sun and Earth over the <b>measured LOLA skyline</b> of 45 lunar sites, hour by hour.
