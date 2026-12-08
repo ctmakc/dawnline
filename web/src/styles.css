@@ -299,3 +299,4 @@ footer { padding: 4rem var(--gutter) 6rem; margin-top: 4rem; border-top: 1px sol
   .rv { opacity: 1; transform: none; }
   .map.sweep img { mask-image: none; -webkit-mask-image: none; }
 }
+a[data-xu] { cursor: pointer; }

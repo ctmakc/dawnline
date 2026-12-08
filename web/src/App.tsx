@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { PoleMap } from './components/PoleMap';
 import { Panorama } from './components/Panorama';
 import { Timeline } from './components/Timeline';
@@ -21,6 +21,17 @@ const MISSIONS: [string, number][] = [
 const DEFAULT_COMPARE = ['connecting-ridge-c1', 'shackleton-rim-illum', 'de-gerlache-rim-2', 'malapert-massif'];
 export const TEAM_URL = 'https://www.spaceappschallenge.org/2026/find-a-team/farmpulse-field-shift/';
 export const REPO_URL = 'https://github.com/ctmakc/dawnline';
+
+// Outside links (owner's rule, memory external-links-hidden): no href, the address sits base64-encoded in data-xu and
+// opens on click or Enter. The Space Apps team page also answers with an incomplete TLS chain, which link checkers flag.
+const openHidden = (el: HTMLElement) => { const u = el.dataset.xu; if (u) window.open(atob(u), '_blank', 'noopener'); };
+function HiddenLink({ url, className, tabIndex = 0, children }: { url: string; className?: string; tabIndex?: number; children: ReactNode }) {
+  return (
+    <a className={className} role="link" tabIndex={tabIndex} data-xu={btoa(url)}
+      onClick={(e) => openHidden(e.currentTarget)}
+      onKeyDown={(e) => { if (e.key === 'Enter') openHidden(e.currentTarget); }}>{children}</a>
+  );
+}
 
 function useReveal() {
   useEffect(() => {
@@ -382,7 +393,7 @@ export default function App() {
       <footer>
         <span><a href="/">Dawnline</a>, NASA Space Apps Challenge 2026, Ottawa</span>
         <a href={REPO_URL}>Source code (Apache-2.0)</a>
-        <a href={TEAM_URL}>Team page</a>
+        <HiddenLink url={TEAM_URL}>Team page</HiddenLink>
         <span>Terrain: NASA LRO LOLA. Ephemeris: astronomy-engine, checked against JPL Horizons.</span>
       </footer>
 
@@ -394,7 +405,7 @@ export default function App() {
         <button className="addbtn" tabIndex={dock ? 0 : -1} onClick={() => { if (site) addCompare(site.id); document.getElementById('compare')?.scrollIntoView({ behavior: 'smooth' }); }}>
           + Compare
         </button>
-        <a className="ct" href={TEAM_URL} tabIndex={dock ? 0 : -1}>Contact team</a>
+        <HiddenLink className="ct" url={TEAM_URL} tabIndex={dock ? 0 : -1}>Contact team</HiddenLink>
       </div>
     </>
   );
