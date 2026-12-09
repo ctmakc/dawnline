@@ -393,6 +393,7 @@ export default function App() {
       <footer>
         <span><a href="/">Dawnline</a>, NASA Space Apps Challenge 2026, Ottawa</span>
         <a href={REPO_URL}>Source code (Apache-2.0)</a>
+        <a href="https://vibevesty.com/projects/dawnline">Listed on Vibevesty</a>
         <HiddenLink url={TEAM_URL}>Team page</HiddenLink>
         <span>Terrain: NASA LRO LOLA. Ephemeris: astronomy-engine, checked against JPL Horizons.</span>
       </footer>
